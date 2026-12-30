@@ -1,0 +1,6 @@
+{
+  "name": "FarmSense",
+  "description": "Weekly farming action planner with Open-Meteo forecasts, editable crop rules, and AI explanations in English and Urdu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
